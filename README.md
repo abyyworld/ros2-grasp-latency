@@ -1,12 +1,15 @@
 # ros2-grasp-latency
 
-**How much end-to-end latency does writing a ROS 2 grasp node in Python cost
-against the same pipeline in C++, from RGB-D frame to joint command, and at
-what control rate does it matter?**
+**Summary.** One frozen 8-stage grasp pipeline (RGB-D frame to joint command), written twice: C++ with Eigen and Python with NumPy.
+An equivalence gate (worst deviation 2.45e-13) must pass before any latency is quoted.
+In one process on an Apple M-series host, Python is 5.67x slower at p50 (201.8 ms against 35.6 ms).
+Behind a real ROS 2 node at 30 Hz, the rclpy node drops 77.8 to 85.8% of frames; the composed rclcpp node drops none.
+The cause is NumPy's BLAS: the stock arm64 ROS 2 container ships the reference BLAS, 10.8x slower than OpenBLAS on the RANSAC plane product that is 93% of the frame.
 
-One frozen 8-stage spec ([docs/ALGORITHM.md](docs/ALGORITHM.md)), two
-implementations of it, the same recorded bytes into both, and an equivalence
-gate that has to pass before any latency number is quoted.
+The question: **how much end-to-end latency does writing a ROS 2 grasp node in
+Python cost against the same pipeline in C++, and at what control rate does it
+matter?** The spec is [docs/ALGORITHM.md](docs/ALGORITHM.md); the same recorded
+bytes go into both implementations.
 
 ## The answer
 
@@ -50,7 +53,10 @@ converter discards the first 100 as warm-up, so the drop rate for
 `.rep1`, `.rep2` and `.rep3` files are the three repeats in the table. The
 fourth file per arm, without a `.rep` suffix, is an earlier standalone run and
 is the one `results/RESULTS.md` reports, which is why its ROS rows carry a
-single number where this table carries three.
+single number where this table carries three. The repeat files were committed
+before the renaming fix in `docker/run_full_comparison.sh`, so they carry the
+old names: `.rep1.rep2.rep3` is repeat 1, `.rep2.rep3` is repeat 2 and `.rep3`
+is repeat 3.
 
 ### The BLAS is the whole story, and it was measured
 
@@ -488,7 +494,7 @@ It runs six alternating repeats of `SCHED_OTHER` and `SCHED_FIFO`, the
 has it. `SCHED_FIFO` needs `CAP_SYS_NICE`; without it the run still completes
 and records `fifo-denied` in its header rather than reporting a null result.
 
-### With Docker: the ROS 2 layer, which has produced no number yet
+### With Docker: the ROS 2 layer
 
 ROS 2 cannot be installed in the container this repository was written in, so
 `ros2_ws/` and `docker/` are built and run inside the image and nowhere else.

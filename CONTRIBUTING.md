@@ -55,7 +55,7 @@ pushed to a remote. This is portfolio work and it carries one author's name.
 
 ## Environment note
 
-ROS 2 cannot be installed in the Claude Code container: the egress proxy
-returns 403 for packages.ros.org. The pure C++ and Python cores, the dataset
+ROS 2 could not be installed in the sandbox this was developed in: its egress
+proxy returned 403 for packages.ros.org. The pure C++ and Python cores, the dataset
 generator, the benchmark and the analysis all run without it. The ROS 2
 packages build and run through `docker/`, on a host that has Docker.
