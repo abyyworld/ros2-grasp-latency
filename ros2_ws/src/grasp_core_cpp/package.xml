@@ -8,7 +8,7 @@
     from cpp/ with plain CMake and installed to CMAKE_PREFIX_PATH) as an ament
     package. No sources; see docker/Dockerfile for how grasp_core is installed.
   </description>
-  <maintainer email="kenny09077@gmail.com">ros2-grasp-latency</maintainer>
+  <maintainer email="abyyworld@users.noreply.github.com">ros2-grasp-latency</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

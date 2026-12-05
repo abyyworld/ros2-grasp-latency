@@ -11,7 +11,7 @@
     no composable variant because rclpy has no component loader and no
     intra-process transport, which is itself one of the findings.
   </description>
-  <maintainer email="kenny09077@gmail.com">ros2-grasp-latency</maintainer>
+  <maintainer email="abyyworld@users.noreply.github.com">ros2-grasp-latency</maintainer>
   <license>Apache-2.0</license>
 
   <depend>rclpy</depend>

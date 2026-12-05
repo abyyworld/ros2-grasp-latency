@@ -21,7 +21,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='ros2-grasp-latency',
-    maintainer_email='kenny09077@gmail.com',
+    maintainer_email='abyyworld@users.noreply.github.com',
     description='rclpy grasp node wrapping the Python pipeline at python/grasp_core.',
     license='Apache-2.0',
     entry_points={

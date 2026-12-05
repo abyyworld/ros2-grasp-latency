@@ -4,7 +4,7 @@
 An equivalence gate (worst deviation 2.45e-13) must pass before any latency is quoted.
 In one process on an Apple M-series host, Python is 5.67x slower at p50 (201.8 ms against 35.6 ms).
 Behind a real ROS 2 node at 30 Hz, the rclpy node drops 77.8 to 85.8% of frames; the composed rclcpp node drops none.
-The cause is NumPy's BLAS: the stock arm64 ROS 2 container ships the reference BLAS, 10.8x slower than OpenBLAS on the RANSAC plane product that is 93% of the frame.
+The likely cause is NumPy's BLAS: the stock arm64 ROS 2 container ships the reference BLAS, which ran the RANSAC plane product (93% of the frame) at 2.17 GFLOP/s against 23.50 with OpenBLAS on an x86 host (10.8x, measured on different machines).
 
 The question: **how much end-to-end latency does writing a ROS 2 grasp node in
 Python cost against the same pipeline in C++, and at what control rate does it
@@ -75,6 +75,10 @@ large matrix product, so Python's standing on this pipeline is decided by that
 one number. With OpenBLAS, Python wins the stage outright and the whole
 pipeline lands near parity. With the reference BLAS that ships in a standard
 ROS 2 container, it loses the stage 5.2x and the pipeline with it.
+
+One caveat on that ratio: the two rows differ in CPU, NumPy version and BLAS
+at once, so 10.8x is not a pure BLAS effect. The controlled check, OpenBLAS
+installed inside the same arm64 container, has not been run here.
 
 Every stage that is *not* a large matrix product is 10.3x to 237x slower in
 Python on this host:

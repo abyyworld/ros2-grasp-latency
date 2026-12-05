@@ -100,7 +100,7 @@
         "bail_points": {
           "none": 100
         },
-        "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter128.r0.equivalence.json"
+        "report": "sweepwork/stride1_iter128.r0.equivalence.json"
       },
       "cpp": {
         "impl": "cpp",
@@ -339,7 +339,7 @@
             "bail_points": {
               "none": 100
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter128.r0.equivalence.json"
+            "report": "sweepwork/stride1_iter128.r0.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -578,7 +578,7 @@
             "bail_points": {
               "none": 100
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter128.r1.equivalence.json"
+            "report": "sweepwork/stride1_iter128.r1.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -881,7 +881,7 @@
         "bail_points": {
           "none": 100
         },
-        "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride2_iter128.r0.equivalence.json"
+        "report": "sweepwork/stride2_iter128.r0.equivalence.json"
       },
       "cpp": {
         "impl": "cpp",
@@ -1120,7 +1120,7 @@
             "bail_points": {
               "none": 100
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride2_iter128.r0.equivalence.json"
+            "report": "sweepwork/stride2_iter128.r0.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -1359,7 +1359,7 @@
             "bail_points": {
               "none": 100
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride2_iter128.r1.equivalence.json"
+            "report": "sweepwork/stride2_iter128.r1.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -1663,7 +1663,7 @@
           "none": 97,
           "grasp": 3
         },
-        "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride4_iter128.r0.equivalence.json"
+        "report": "sweepwork/stride4_iter128.r0.equivalence.json"
       },
       "cpp": {
         "impl": "cpp",
@@ -1903,7 +1903,7 @@
               "none": 97,
               "grasp": 3
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride4_iter128.r0.equivalence.json"
+            "report": "sweepwork/stride4_iter128.r0.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -2143,7 +2143,7 @@
               "none": 97,
               "grasp": 3
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride4_iter128.r1.equivalence.json"
+            "report": "sweepwork/stride4_iter128.r1.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -2442,7 +2442,7 @@
           "grasp": 90,
           "none": 10
         },
-        "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride8_iter128.r0.equivalence.json"
+        "report": "sweepwork/stride8_iter128.r0.equivalence.json"
       },
       "cpp": {
         "impl": "cpp",
@@ -2682,7 +2682,7 @@
               "grasp": 90,
               "none": 10
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride8_iter128.r0.equivalence.json"
+            "report": "sweepwork/stride8_iter128.r0.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -2922,7 +2922,7 @@
               "grasp": 90,
               "none": 10
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride8_iter128.r1.equivalence.json"
+            "report": "sweepwork/stride8_iter128.r1.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -3225,7 +3225,7 @@
         "bail_points": {
           "none": 100
         },
-        "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter32.r0.equivalence.json"
+        "report": "sweepwork/stride1_iter32.r0.equivalence.json"
       },
       "cpp": {
         "impl": "cpp",
@@ -3464,7 +3464,7 @@
             "bail_points": {
               "none": 100
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter32.r0.equivalence.json"
+            "report": "sweepwork/stride1_iter32.r0.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -3703,7 +3703,7 @@
             "bail_points": {
               "none": 100
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter32.r1.equivalence.json"
+            "report": "sweepwork/stride1_iter32.r1.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -4006,7 +4006,7 @@
         "bail_points": {
           "none": 100
         },
-        "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter8.r0.equivalence.json"
+        "report": "sweepwork/stride1_iter8.r0.equivalence.json"
       },
       "cpp": {
         "impl": "cpp",
@@ -4245,7 +4245,7 @@
             "bail_points": {
               "none": 100
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter8.r0.equivalence.json"
+            "report": "sweepwork/stride1_iter8.r0.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",
@@ -4484,7 +4484,7 @@
             "bail_points": {
               "none": 100
             },
-            "report": "/tmp/claude-0/-home-user-ros2-grasp-latency/24a788c5-f168-5fe4-92dd-6384a0ad1435/scratchpad/sweepwork/stride1_iter8.r1.equivalence.json"
+            "report": "sweepwork/stride1_iter8.r1.equivalence.json"
           },
           "cpp": {
             "impl": "cpp",

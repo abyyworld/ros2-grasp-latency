@@ -11,7 +11,7 @@
     on and off. Also ships frame_publisher, a live stand-in for the camera that
     stamps at publish time so end-to-end latency is measurable.
   </description>
-  <maintainer email="kenny09077@gmail.com">ros2-grasp-latency</maintainer>
+  <maintainer email="abyyworld@users.noreply.github.com">ros2-grasp-latency</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

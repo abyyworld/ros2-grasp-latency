@@ -30,10 +30,8 @@ Every addition should be framed as a question with a measured answer.
 
 ## Git
 
-Commit and push as `abyyworld <annolieberto@gmail.com>`, and only ever to that
-account. Do not add a `Co-Authored-By` trailer, a session link, or any other
-assistant attribution to a commit message, a pull request, or anything else
-pushed to a remote. This is portfolio work and it carries one author's name.
+Commits go to `main` under the author's GitHub account. History is never
+rewritten: a mistake is corrected by a new commit that says what was wrong.
 
 ## Technical invariants
 
