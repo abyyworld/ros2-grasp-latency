@@ -114,12 +114,12 @@ step "benchmarks: $FRAMES measured frames after $WARMUP warm-up, per run"
 for entry in $DATASETS; do
   name="${entry%%:*}"
   printf '\n    --- %s ---\n' "$name" >&2
-  "${PIN[@]}" ./"$BUILD_DIR"/bench_pipeline \
+  "${PIN[@]+"${PIN[@]}"}" ./"$BUILD_DIR"/bench_pipeline \
     --dataset "$DATA_DIR/$name" \
     --out-timing "$OUT_DIR/cpp.$name.timing.jsonl" \
     --out-output "$OUT_DIR/cpp.$name.output.jsonl" \
     --warmup "$WARMUP" --frames "$FRAMES"
-  "${PIN[@]}" python3 python/bench/bench_pipeline.py \
+  "${PIN[@]+"${PIN[@]}"}" python3 python/bench/bench_pipeline.py \
     --dataset "$DATA_DIR/$name" \
     --out-timing "$OUT_DIR/py.$name.timing.jsonl" \
     --out-output "$OUT_DIR/py.$name.output.jsonl" \
@@ -142,7 +142,7 @@ if [ "${SKIP_ONE_THREAD:-0}" = "1" ] || [ "$reference_benchmarked" = "0" ]; then
 else
   printf '\n    --- %s, BLAS pinned to one thread ---\n' "$REFERENCE" >&2
   OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
-    "${PIN[@]}" python3 python/bench/bench_pipeline.py \
+    "${PIN[@]+"${PIN[@]}"}" python3 python/bench/bench_pipeline.py \
       --dataset "$DATA_DIR/$REFERENCE" \
       --out-timing "$OUT_DIR/py1t.$REFERENCE.timing.jsonl" \
       --out-output "$OUT_DIR/py1t.$REFERENCE.output.jsonl" \
