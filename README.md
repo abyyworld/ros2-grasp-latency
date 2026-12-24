@@ -2,6 +2,10 @@
 
 The same robot grasping code, written in C++ and in Python, timed to see what Python costs when a camera sends 30 frames a second.
 
+[![Two simulated robot arms play whack-a-mole. The Python arm reacts late and misses about half, the C++ arm hits most](media/whack_a_mole.webp)](media/whack_a_mole.mp4)
+
+[Watch it with sound](media/whack_a_mole.mp4). The game is simulated and was made for this clip. The delays are real: each arm only sees the newest frame its program had finished, replayed from one saved run ([Python](results/ros2_py.rep3.timing.jsonl), [C++](results/ros2_cpp.rep2.rep3.timing.jsonl)). Both ran in their own process, and both are the middle run of three. This is the first of five rounds. Over all five, Python hit 5 to 7 of 13 and C++ 11 or 12.
+
 ## What was found
 
 Setup: one arm64 machine, a ROS 2 Jazzy Linux container, and NumPy using the basic "reference" BLAS (its maths library). Synthetic 640x480 frames, 2100 sent at 30 a second per run, first 100 not counted, three runs each.
